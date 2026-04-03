@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hamper Heaven</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body { font-family: Arial; margin:0; }
+
+header {
+  text-align:center;
+  padding:15px;
+  background:#ffd6e0;
+  font-size:24px;
+}
+
+nav {
+  text-align:center;
+  padding:10px;
+}
+
+nav a {
+  margin:10px;
+  text-decoration:none;
+  color:black;
+}
+
+.hero {
+  text-align:center;
+  padding:30px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* desktop: 3 per row */
+  gap: 15px;
+  width: 100%;
+  max-width: 1200px; /* optional, keeps layout tidy */
+  margin: 0 auto; /* centers container */
+}
+@media (max-width: 768px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 0 auto; /* ensures centered */
+  }
+}
+
+@media (max-width: 480px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin: 0 auto; /* centered */
+  }
+}
+.products img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centers image inside the cell */
+}
+.card {
+  border:1px solid #eee;
+  padding:10px;
+  text-align:center;
+  border-radius:10px;
+}
+
+.card img {
+  width:70%;
+  height:300px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.price {
+  color:#ff4d88;
+  font-weight:bold;
+}
+
+button {
+  background:#ff4d88;
+  color:white;
+  border:none;
+  padding:8px 15px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+/* REVIEWS (always 3) */
+.testimonials {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:15px;
+  padding:20px;
+  background:#ffe4ec;
+}
+
+.testimonials img {
+  width:70%;
+  border-radius:10px;
+}
+
+.footer {
+  text-align:center;
+  padding:20px;
+  background:#f8f8f8;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>Hamper Heaven 🎀</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Turn your special moments into something extra ✨</h1>
+<p>Handmade gifts made with love 💖 DM to order</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+<!-- img1 to img6 -->
+
+<div class="card">
+<img src="img1.jpeg">
+<h3>Sunflower Keychain</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Sunflower%20Keychain">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img2.jpeg">
+<h3>Penguin Keychain</h3>
+<p class="price">₹119</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Penguin%20Keychain">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img3.jpeg">
+<h3>Baby Bunny Keychain</h3>
+<p class="price">₹119</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Baby%20Bunny%20Keychain">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img4.jpeg">
+<h3>Lily Keychain</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Lily%20Keychain">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img5.jpeg">
+<h3>Velvet Daisy</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Velvet%20Daisy">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img6.jpeg">
+<h3>Evil Bloom Keychain</h3>
+<p class="price">₹89</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Evil%20Bloom%20Keychain">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img17.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img18.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img19.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img20.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img21.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img22.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img23.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div><div class="card">
+<img src="img24.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img25.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img26.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img27.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img28.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img29.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+
+<div class="card">
+<img src="img30.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img31.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+<div class="card">
+<img src="img32.jpeg">
+<h3>Product 17</h3>
+<p class="price">₹99</p>
+<a href="https://wa.me/919049234405?text=I%20want%20Product%2017">
+<button>Order on WhatsApp</button>
+</a>
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+<section>
+<h2 style="text-align:center;">What Our Customers Say 💖</h2>
+
+<div class="testimonials">
+<img src="img7.jpeg">
+<img src="img9.jpeg">
+<img src="img10.jpeg">
+<img src="img11.jpeg">
+<img src="img16.jpeg">
+<img src="img14.jpeg">
+<img src="img13.jpeg">
+<img src="img12.jpeg">
+<img src="img15.jpeg">
+<img src="img8.jpeg">
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>📞 Contact: 919049234405</p>
+<p>📸 Instagram: 
+<a href="https://instagram.com/hamperheaven.in_" target="_blank">
+@hamperheaven.in_
+</a>
+</p>
+<p>Made with 💖 by Hamper Heaven</p>
+</div>
+
+</body>
+</html>
